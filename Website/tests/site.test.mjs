@@ -34,7 +34,7 @@ test("the public page exposes the approved semantic journey", () => {
   assert.match(html, /Coming to the App Store/);
   assert.match(html, /mailto:hello@auroraforgelab\.com/);
   assert.match(html, /founder-led/i);
-  assert.match(html, /class="button button-primary"[^>]*href="mailto:hello@auroraforgelab\.com/);
+  assert.match(html, /class="button button-primary" href="https:\/\/github\.com\/kenny2077\/aurora-survival" target="_blank" rel="noopener noreferrer">GitHub/);
   assert.match(html, /class="availability-label">Coming to the App Store<\/span>/);
   assert.match(html, /How is Aurora’s content verified\?/);
   assert.match(html, /source metadata[^<]*signed before activation[^<]*physical iPhone 13/i);
@@ -84,22 +84,22 @@ test("the hero demo quotes the reviewed manual verbatim and works without JavaSc
   const css = readRequired(stylesPath);
   const manual = JSON.parse(readRequired(manualSourcePath));
   const ask = html.match(/<aside class="ask"[\s\S]*?<\/aside>/)?.[0] ?? "";
-  const answers = [...ask.matchAll(/<article class="ask-answer" data-answer="([^"]+)">([\s\S]*?)<\/article>/g)];
+  const answers = [...ask.matchAll(/<article class="ask-answer" data-answer="([^"]+)" data-lesson="([^"]+)">([\s\S]*?)<\/article>/g)];
 
   assert.ok(ask, "the hero needs the Ask the field manual card");
   assert.equal((ask.match(/<input type="radio" name="ask"/g) ?? []).length, answers.length);
   assert.equal((ask.match(/ checked>/g) ?? []).length, 1, "exactly one question starts selected");
-  assert.ok(answers.length >= 3, "expected several real manual answers");
+  assert.equal(answers.length, 2, "two real manual answers keep the card short");
 
-  for (const [, key, body] of answers) {
+  for (const [, key, title, body] of answers) {
     assert.match(ask, new RegExp(`<input type="radio" name="ask" value="${key}"`));
-    const title = text(body.match(/<p class="ask-path">([\s\S]*?)<\/p>/)[1]).split(" / ").pop();
+    assert.doesNotMatch(body, /class="ask-path"/, "the answer starts with its steps");
     const lesson = manual.lessons.find((entry) => entry.title === title);
     assert.ok(lesson, `"${title}" must be a real manual lesson`);
     assert.equal(lesson.reviewStatus, "primary-source-verified", `${title} must be reviewed`);
     const steps = [...body.matchAll(/<li>([\s\S]*?)<\/li>/g)].map((m) => text(m[1]));
     assert.deepEqual(steps, lesson.actions, `${title} steps must match the manual exactly`);
-    assert.equal(text(body.match(/<p class="ask-warn">([\s\S]*?)<\/p>/)[1]), lesson.warnings[0]);
+    assert.doesNotMatch(body, /class="ask-warn"/, `${title} stays lean without the warning line`);
     const organizations = new Set(lesson.sourceIDs.map((id) => manual.sources.find((s) => s.id === id).organization));
     for (const organization of organizations) assert.ok(body.includes(organization), `${title} must cite ${organization}`);
   }
@@ -147,7 +147,7 @@ test("the field journey exposes safe open-source and founder links", () => {
     html,
     /href="https:\/\/github\.com\/kenny2077"[^>]*target="_blank"[^>]*rel="noopener noreferrer"/,
   );
-  assert.match(html, /class="nav-github" href="https:\/\/github\.com\/kenny2077"[^>]*aria-label="Kenny Guo on GitHub"/);
+  assert.doesNotMatch(html, /class="nav-github"/, "GitHub lives in the hero action, not the header");
   for (const anchor of html.matchAll(/href="#([^"]+)"/g)) {
     assert.match(html, new RegExp(`id="${anchor[1]}"`), `in-page link #${anchor[1]} needs a target`);
   }

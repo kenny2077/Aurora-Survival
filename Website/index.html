@@ -11,11 +11,12 @@
   <link rel="preload" href="assets/fonts/archivo-latin-var.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="styles.css">
   <script>document.documentElement.classList.add("js")</script>
+  <script src="assets/vendor/lenis.min.js" defer></script>
   <script src="script.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to content</a>
-  <div class="frame" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+  <div class="frame" aria-hidden="true"></div>
 
   <header class="site-header">
     <nav class="nav-shell" aria-label="Primary navigation">
@@ -23,7 +24,6 @@
         <img src="assets/aurora-icon.webp" width="512" height="512" alt="Aurora Survival app icon showing teal and indigo northern lights" decoding="async">
         <span class="brand-lockup">
           <span class="brand-title">Aurora Survival</span>
-          <span class="brand-family">An Aurora Forge Lab product</span>
         </span>
       </a>
 
@@ -36,7 +36,6 @@
         <a href="#field-kit"><span class="nav-index" aria-hidden="true">1</span> Field kit</a>
         <a href="https://github.com/kenny2077/aurora-survival" target="_blank" rel="noopener noreferrer"><span class="nav-index" aria-hidden="true">2</span> Open Source</a>
         <a href="#story"><span class="nav-index" aria-hidden="true">3</span> Founder</a>
-        <a class="nav-github" href="https://github.com/kenny2077" target="_blank" rel="noopener noreferrer" aria-label="Kenny Guo on GitHub">GitHub <span aria-hidden="true">↗</span></a>
       </div>
     </nav>
   </header>
@@ -47,63 +46,37 @@
       <canvas class="field hero-field" aria-hidden="true"></canvas>
       <div class="hero-copy-wrap">
         <h1 id="hero-title">Survival intelligence that stays with you.</h1>
-        <p class="hero-copy">Aurora is an AI survival assistant powered by a large language model that runs entirely on your iPhone or iPad. Ask in plain words and it answers from a reviewed field manual, with offline maps and species identification beside it—ready when the network isn’t.</p>
-        <div class="hero-actions" aria-label="Aurora availability and contact">
-          <a class="button button-primary" href="mailto:hello@auroraforgelab.com?subject=Aurora%20Survival">Contact Aurora</a>
+        <p class="hero-copy">A large language model that runs entirely on your iPhone or iPad, answering from a reviewed field manual. No signal needed.</p>
+        <div class="hero-actions" aria-label="Aurora source code and availability">
+          <a class="button button-primary" href="https://github.com/kenny2077/aurora-survival" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
           <span class="availability-label">Coming to the App Store</span>
         </div>
       </div>
 
       <aside class="ask" aria-labelledby="ask-title">
         <div class="ask-head">
-          <h2 class="ask-title" id="ask-title">Ask the field manual</h2>
+          <h2 class="ask-title" id="ask-title">Ask the field agent</h2>
         </div>
         <fieldset class="ask-questions">
           <legend class="sr-only">Choose a question</legend>
-          <label><input type="radio" name="ask" value="bleed" checked> <span>Someone is bleeding heavily. What do I do?</span></label>
-          <label><input type="radio" name="ask" value="lost"> <span>I’m lost. Should I stay put or walk out?</span></label>
-          <label><input type="radio" name="ask" value="water"> <span>I found a stream. Which water is safest?</span></label>
+          <label><input type="radio" name="ask" value="water" checked> <span>I found a stream. Which water is safest?</span></label>
           <label><input type="radio" name="ask" value="cold"> <span>My friend is shivering and confused. Now what?</span></label>
         </fieldset>
         <div class="ask-answers">
-          <article class="ask-answer" data-answer="bleed">
-            <p class="ask-path">Wilderness First Aid <span aria-hidden="true">/</span> Control Severe Bleeding</p>
-            <ol>
-              <li>Expose the wound and press firmly with gauze or clean cloth.</li>
-              <li>Maintain pressure and add material without repeatedly lifting the first pad to check.</li>
-              <li>For uncontrolled life-threatening limb bleeding, apply a commercial tourniquet according to training and record the time.</li>
-            </ol>
-            <p class="ask-warn">Do not loosen a tourniquet after application; obtain emergency evacuation as quickly as possible.</p>
-            <p class="ask-cite">Primary sources: American Red Cross; NOAA National Weather Service</p>
-          </article>
-          <article class="ask-answer" data-answer="lost">
-            <p class="ask-path">Survival Basics <span aria-hidden="true">/</span> Decide Whether to Stay or Move</p>
-            <ol>
-              <li>Ask whether anyone knows your route and whether searchers are likely.</li>
-              <li>Compare the risks of staying with the terrain, distance, daylight, weather, injury, and certainty of any move.</li>
-              <li>If staying, make shelter and signals; if moving, leave a clear note and mark direction and time.</li>
-            </ol>
-            <p class="ask-warn">Do not move on a guess or separate a group without a clear rescue reason.</p>
-            <p class="ask-cite">Primary sources: U.S. National Park Service</p>
-          </article>
-          <article class="ask-answer" data-answer="water">
-            <p class="ask-path">Find and Treat Water <span aria-hidden="true">/</span> Choose the Safest Source</p>
-            <ol>
+          <article class="ask-answer" data-answer="water" data-lesson="Choose the Safest Source">
+                        <ol>
               <li>Prefer a known safe supply, then clearer moving water collected upstream from camps, livestock, roads, or waste.</li>
               <li>Avoid water with fuel sheen, chemical smell, toxic algae, dead animals, mine drainage, or industrial runoff.</li>
               <li>Collect where the bank is stable and you cannot be swept into the water.</li>
             </ol>
-            <p class="ask-warn">Boiling and ordinary filters cannot make chemically contaminated or salty water safe.</p>
             <p class="ask-cite">Primary sources: Centers for Disease Control and Prevention</p>
           </article>
-          <article class="ask-answer" data-answer="cold">
-            <p class="ask-path">Wilderness First Aid <span aria-hidden="true">/</span> Treat Hypothermia and Frostbite</p>
-            <ol>
+          <article class="ask-answer" data-answer="cold" data-lesson="Treat Hypothermia and Frostbite">
+                        <ol>
               <li>Move out of wind and wet, replace wet clothing, and insulate above and below.</li>
               <li>Warm the chest, neck, armpits, and groin with wrapped warm packs or shared body heat.</li>
               <li>Protect frostbitten tissue from pressure and refreezing; evacuate serious cases.</li>
             </ol>
-            <p class="ask-warn">Do not rub frostbite, use direct fire, give alcohol, or thaw tissue that may refreeze.</p>
             <p class="ask-cite">Primary sources: American Red Cross; NOAA National Weather Service</p>
           </article>
         </div>
@@ -112,7 +85,7 @@
 
     <section class="statement" aria-label="Why Aurora exists">
       <div class="pin">
-        <p>Aurora is built for the hours after the signal drops. A reviewed field manual, signed offline maps, species identification, and a language model live on the device you already carry, <em>so your questions and photos never have to leave it.</em></p>
+        <p>Built for the hours after the signal drops. Manual, maps, species ID and a language model, all on your phone. <em>Nothing leaves it.</em></p>
       </div>
     </section>
 
@@ -120,7 +93,7 @@
       <div class="stage-copy">
         <p class="kicker">Physical build</p>
         <h2 id="product-capture-title">The real app.<br>On the real device.</h2>
-        <p>Captured directly from Aurora 1.1.0 running on iPhone 13. No concept interface, cloud session, or staged dashboard.</p>
+        <p>Captured from Aurora 1.1.0 on iPhone 13. No mockups.</p>
         <dl class="stage-notes">
           <div><dt>Device</dt><dd>iPhone 13</dd></div>
           <div><dt>Mode</dt><dd>Offline-ready</dd></div>
@@ -137,7 +110,7 @@
       <div class="container">
         <p class="kicker">Field kit</p>
         <h2 id="kit-title">Four tools. No signal required.</h2>
-        <p class="sub">Prepare models and map packages while you are connected. After that, Ask, Manual, Maps, and Species ID run on the phone.</p>
+        <p class="sub">Download once while connected. Then it all runs on the phone.</p>
 
         <div class="stack">
           <article class="tool" style="--i:0" aria-labelledby="tool-ask">
@@ -145,11 +118,10 @@
             <div class="tool-body">
               <p class="tool-tag">Ask</p>
               <h3 id="tool-ask">An on-device language model.</h3>
-              <p>Ask in plain words. A local model answers on the phone and links up to two exact Manual passages, so you can read the source yourself.</p>
+              <p>Ask in plain words. A local model answers and links the exact Manual passages.</p>
               <ul class="chips" aria-label="Ask facts">
                 <li>Runs locally</li><li>Exact Manual links</li><li>Set up once in Tools</li>
               </ul>
-              <p class="tool-note">No model installed? Ask shows setup instead of guessing.</p>
             </div>
             <ol class="tool-visual flow" aria-label="How Ask answers">
               <li>Your question</li>
@@ -164,7 +136,7 @@
             <div class="tool-body">
               <p class="tool-tag">Manual</p>
               <h3 id="tool-manual">A reviewed field manual.</h3>
-              <p>Short lessons with numbered steps and plain warnings. Every passage carries primary-source metadata and opens at the exact spot an answer cites.</p>
+              <p>Short lessons with numbered steps. Every passage cites its primary source.</p>
               <ul class="chips" aria-label="Manual facts">
                 <li>Primary-source metadata</li><li>Exact passage links</li><li>Readable offline</li>
               </ul>
@@ -180,7 +152,7 @@
             <div class="tool-body">
               <p class="tool-tag">Maps</p>
               <h3 id="tool-maps">Signed offline maps.</h3>
-              <p>Download map packages while you still have a connection. Each package is verified and signed before it activates, then works with no signal at all.</p>
+              <p>Download while connected. Every package is verified and signed before it activates.</p>
               <ul class="chips" aria-label="Maps facts">
                 <li>Ed25519 signatures</li><li>SHA-256 checks</li><li>Atomic activation</li>
               </ul>
@@ -194,11 +166,11 @@
             <div class="tool-body">
               <p class="tool-tag">Open-source species intelligence</p>
               <h3 id="species-title">Identify what’s around you. Keep the photo local.</h3>
-              <p>Aurora’s separate species scanner runs BioCLIP-2 on the device through Core ML, prepared for offline field use. Photos are never sent off the phone.</p>
+              <p>BioCLIP-2 runs on the device through Core ML. Photos are never sent off the phone.</p>
               <ul class="chips" aria-label="Species ID facts">
                 <li>Core ML on device</li><li>Optional signed download</li><li>Open source</li>
               </ul>
-              <p class="tool-note">Results are likely matches, not certainty, and never permission to approach, handle, or eat wildlife.</p>
+              <p class="tool-note">Results are likely matches, not certainty—never permission to handle or eat wildlife.</p>
               <a class="text-link external-link" href="https://github.com/kenny2077/aurora-species-BioCLIP" target="_blank" rel="noopener noreferrer">Explore the BioCLIP repository <span aria-hidden="true">↗</span></a>
             </div>
             <div class="tool-visual species-visual" aria-hidden="true">
@@ -223,7 +195,7 @@
         <div class="story-copy">
           <p class="kicker">Founder</p>
           <h2 id="story-title">Built for the moments infrastructure can’t reach.</h2>
-          <p>Aurora Survival is a founder-led field product built around privacy, evidence, and offline reliability. It is an educational aid—not a replacement for emergency services, certified first-aid training, or professional judgment.</p>
+          <p>A founder-led product built for privacy, evidence and offline use. An educational aid—not a replacement for emergency services or first-aid training.</p>
           <details class="contact-menu">
             <summary>Contact Aurora <span class="contact-toggle" aria-hidden="true"></span></summary>
             <div class="contact-options">
@@ -238,11 +210,11 @@
           <div class="faq-list">
             <details>
               <summary>Does Aurora work without a connection?</summary>
-              <p>Yes. Once the selected model and map packages are prepared, Aurora’s guidance, Manual, maps, and species scanner run locally.</p>
+              <p>Yes. Once models and maps are downloaded, everything runs on the phone.</p>
             </details>
             <details>
               <summary>How is Aurora’s content verified?</summary>
-              <p>Manual content carries source metadata and exact passage links, map packages are signed before activation, and the current build was validated on a physical iPhone 13.</p>
+              <p>Passages carry source metadata, maps are signed before activation, and the build is tested on a physical iPhone 13.</p>
             </details>
             <details>
               <summary>Which devices are supported?</summary>
@@ -250,7 +222,7 @@
             </details>
             <details>
               <summary>Can I download it now?</summary>
-              <p>Not yet. Aurora Survival is coming to the App Store. Contact Aurora for product and partnership conversations.</p>
+              <p>Not yet. It’s coming to the App Store.</p>
             </details>
           </div>
         </div>

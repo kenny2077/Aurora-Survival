@@ -1,41 +1,370 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-09-10T15:50:00-05:00",
+  "generatedAt": "2026-12-05T12:00:00Z",
   "title": "Design System: Aurora Survival",
   "extensions": {
     "colorMeta": {
-      "canvas": { "role": "neutral", "displayName": "Field Canvas", "canonical": "#dfe5df", "tonalRamp": ["#18201b", "#303a33", "#4b574e", "#68766c", "#88958b", "#a9b4ab", "#c9d1ca", "#edf1ed"] },
-      "paper": { "role": "neutral", "displayName": "Reading Paper", "canonical": "#f7f9f5", "tonalRamp": ["#1c201b", "#343932", "#50574d", "#70786d", "#929a8f", "#b5bbb1", "#d6dad2", "#f7f9f5"] },
-      "ink": { "role": "neutral", "displayName": "Field Ink", "canonical": "#10201a", "tonalRamp": ["#10201a", "#293a32", "#41554b", "#5b7165", "#788e81", "#97ac9e", "#bac9c0", "#dfe8e2"] },
-      "spruce": { "role": "primary", "displayName": "Deep Spruce", "canonical": "#143f35", "tonalRamp": ["#0b211c", "#143f35", "#235d4f", "#397c69", "#589b85", "#7bb9a5", "#a6d7c6", "#daf2e9"] },
-      "teal": { "role": "primary", "displayName": "Field Teal", "canonical": "#087b76", "tonalRamp": ["#062826", "#08413e", "#085f5b", "#087b76", "#209b95", "#56b9b3", "#90d6d1", "#d1efed"] },
-      "signal": { "role": "primary", "displayName": "Signal Rust", "canonical": "#a6300f", "tonalRamp": ["#321208", "#541b0a", "#7d260d", "#a6300f", "#c94f30", "#e57a60", "#f2aa98", "#fbded5"] },
-      "night": { "role": "neutral", "displayName": "Aurora Night", "canonical": "#061311", "tonalRamp": ["#061311", "#142b27", "#26463f", "#3d6359", "#5a8175", "#7ca095", "#a4c0b7", "#d4e2dd"] },
-      "aurora-cyan": { "role": "secondary", "displayName": "Aurora Cyan", "canonical": "#15d9c5", "tonalRamp": ["#06332f", "#07534b", "#08766c", "#079b8e", "#15bdaa", "#4bd9c8", "#8aeadd", "#d1f8f2"] },
-      "aurora-blue": { "role": "secondary", "displayName": "Aurora Blue", "canonical": "#3478f6", "tonalRamp": ["#101d40", "#183364", "#204b8b", "#2864b7", "#3478f6", "#68a0ff", "#9fc4ff", "#dbe9ff"] },
-      "aurora-violet": { "role": "tertiary", "displayName": "Aurora Violet", "canonical": "#7546ff", "tonalRamp": ["#24124d", "#3a1e77", "#522ba4", "#6938d4", "#7546ff", "#9f78ff", "#c4a8ff", "#eadfff"] }
+      "spruce": {
+        "role": "primary",
+        "displayName": "Deep Spruce",
+        "canonical": "#143f35",
+        "tonalRamp": [
+          "#0b211c",
+          "#143f35",
+          "#235d4f",
+          "#397c69",
+          "#589b85",
+          "#7bb9a5",
+          "#a6d7c6",
+          "#daf2e9"
+        ]
+      },
+      "aurora-cyan": {
+        "role": "secondary",
+        "displayName": "Aurora Cyan",
+        "canonical": "#15d9c5",
+        "tonalRamp": [
+          "#06332f",
+          "#07534b",
+          "#08766c",
+          "#079b8e",
+          "#15d9c5",
+          "#4be3d2",
+          "#7ff0e2",
+          "#d1f8f2"
+        ]
+      },
+      "aurora-cyan-hover": {
+        "role": "secondary",
+        "displayName": "Aurora Cyan Hover",
+        "canonical": "#7ff0e2",
+        "tonalRamp": [
+          "#06332f",
+          "#07534b",
+          "#08766c",
+          "#079b8e",
+          "#15d9c5",
+          "#4be3d2",
+          "#7ff0e2",
+          "#d1f8f2"
+        ]
+      },
+      "aurora-blue": {
+        "role": "secondary",
+        "displayName": "Aurora Blue",
+        "canonical": "#3478f6",
+        "tonalRamp": [
+          "#101d40",
+          "#183364",
+          "#204b8b",
+          "#2864b7",
+          "#3478f6",
+          "#68a0ff",
+          "#9fc4ff",
+          "#dbe9ff"
+        ]
+      },
+      "aurora-violet": {
+        "role": "tertiary",
+        "displayName": "Aurora Violet",
+        "canonical": "#7546ff",
+        "tonalRamp": [
+          "#24124d",
+          "#3a1e77",
+          "#522ba4",
+          "#6938d4",
+          "#7546ff",
+          "#9f78ff",
+          "#c4a8ff",
+          "#eadfff"
+        ]
+      },
+      "lamp": {
+        "role": "signal",
+        "displayName": "Lamp",
+        "canonical": "#ffd9a3",
+        "tonalRamp": [
+          "#3a2610",
+          "#5e3f1c",
+          "#85602f",
+          "#ab8446",
+          "#d1a965",
+          "#ffd9a3",
+          "#ffe7c4",
+          "#fff5e6"
+        ]
+      },
+      "flare": {
+        "role": "signal",
+        "displayName": "Flare",
+        "canonical": "#ff7a4d",
+        "tonalRamp": [
+          "#3d140a",
+          "#661f10",
+          "#9a2f17",
+          "#cc4722",
+          "#ff7a4d",
+          "#ff9e7c",
+          "#ffc3ad",
+          "#ffe8df"
+        ]
+      },
+      "night": {
+        "role": "neutral",
+        "displayName": "Aurora Night",
+        "canonical": "#061311",
+        "tonalRamp": [
+          "#030a09",
+          "#061311",
+          "#0b1f1b",
+          "#143f35",
+          "#3d6359",
+          "#7ca095",
+          "#c3d4cc",
+          "#f5fbf7"
+        ]
+      },
+      "night-2": {
+        "role": "neutral",
+        "displayName": "Night 2",
+        "canonical": "#0b1f1b",
+        "tonalRamp": [
+          "#030a09",
+          "#061311",
+          "#0b1f1b",
+          "#143f35",
+          "#3d6359",
+          "#7ca095",
+          "#c3d4cc",
+          "#f5fbf7"
+        ]
+      },
+      "deep": {
+        "role": "neutral",
+        "displayName": "Deep",
+        "canonical": "#030a09",
+        "tonalRamp": [
+          "#030a09",
+          "#061311",
+          "#0b1f1b",
+          "#143f35",
+          "#3d6359",
+          "#7ca095",
+          "#c3d4cc",
+          "#f5fbf7"
+        ]
+      },
+      "white": {
+        "role": "neutral",
+        "displayName": "Field White",
+        "canonical": "#f5fbf7",
+        "tonalRamp": [
+          "#030a09",
+          "#061311",
+          "#0b1f1b",
+          "#143f35",
+          "#3d6359",
+          "#8aa298",
+          "#c3d4cc",
+          "#f5fbf7"
+        ]
+      },
+      "mist": {
+        "role": "neutral",
+        "displayName": "Mist",
+        "canonical": "#c3d4cc",
+        "tonalRamp": [
+          "#030a09",
+          "#061311",
+          "#0b1f1b",
+          "#143f35",
+          "#3d6359",
+          "#8aa298",
+          "#c3d4cc",
+          "#f5fbf7"
+        ]
+      },
+      "faint": {
+        "role": "neutral",
+        "displayName": "Faint",
+        "canonical": "#8aa298",
+        "tonalRamp": [
+          "#030a09",
+          "#061311",
+          "#0b1f1b",
+          "#143f35",
+          "#3d6359",
+          "#8aa298",
+          "#c3d4cc",
+          "#f5fbf7"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Line",
+        "canonical": "rgba(166, 215, 198, 0.15)"
+      },
+      "line-strong": {
+        "role": "neutral",
+        "displayName": "Line Strong",
+        "canonical": "rgba(166, 215, 198, 0.3)"
+      },
+      "sky-night": {
+        "role": "sky",
+        "displayName": "Sky Night",
+        "canonical": "#14222b",
+        "tonalRamp": [
+          "#080c13",
+          "#14222b",
+          "#1a3946",
+          "#2d343e",
+          "#3d484c"
+        ]
+      },
+      "sky-star": {
+        "role": "sky",
+        "displayName": "Starlight",
+        "canonical": "#ccebf0",
+        "tonalRamp": [
+          "#91bfce",
+          "#a9ced9",
+          "#c5d6d8",
+          "#ccebf0",
+          "#fcfef8"
+        ]
+      },
+      "sky-dust": {
+        "role": "sky",
+        "displayName": "Milky Way Dust",
+        "canonical": "#5e98ab",
+        "tonalRamp": [
+          "#1a6b8d",
+          "#33879a",
+          "#5e98ab",
+          "#7cafc0",
+          "#7b9a9f"
+        ]
+      },
+      "sky-glow": {
+        "role": "sky",
+        "displayName": "Horizon Glow",
+        "canonical": "#f3c465",
+        "tonalRamp": [
+          "#b3964c",
+          "#d3ad47",
+          "#f3c465",
+          "#f8e5a1"
+        ]
+      },
+      "sky-village": {
+        "role": "sky",
+        "displayName": "Village Light",
+        "canonical": "#f8840c",
+        "tonalRamp": [
+          "#a65b17",
+          "#c96007",
+          "#d97410",
+          "#f8840c",
+          "#f7b020"
+        ]
+      }
     },
     "typographyMeta": {
-      "display": { "displayName": "Display", "purpose": "Cinematic hero argument only." },
-      "headline": { "displayName": "Headline", "purpose": "Section-level product arguments." },
-      "title": { "displayName": "Title", "purpose": "Feature and disclosure labels." },
-      "body": { "displayName": "Body", "purpose": "Readable product and trust copy." },
-      "label": { "displayName": "Measurement Label", "purpose": "Facts, device metadata, status signals, and captions." }
+      "display": {
+        "displayName": "Display",
+        "purpose": "Hero headline only."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section arguments that end with a period."
+      },
+      "statement": {
+        "displayName": "Statement",
+        "purpose": "The scroll-lit argument paragraph."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Ask panel title, brand name, and card titles."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Readable product and trust copy, capped in ch."
+      },
+      "label": {
+        "displayName": "Data Label",
+        "purpose": "Measured facts, device metadata, source paths, citations, chips, and status."
+      }
     },
     "shadows": [
-      { "name": "physical-device", "value": "0 36px 88px rgba(0, 0, 0, 0.5)", "purpose": "Lift the real iPhone capture within the product field." }
+      {
+        "name": "ask-panel",
+        "value": "inset 0 0 0 1px rgba(166, 215, 198, 0.3), 0 24px 60px -24px rgba(3, 10, 9, 0.8)",
+        "purpose": "The see-through Ask panel standing in the night."
+      },
+      {
+        "name": "stacked-card",
+        "value": "inset 0 0 0 1px rgba(166, 215, 198, 0.3), 0 -24px 60px -40px rgba(0, 0, 0, 0.8)",
+        "purpose": "Field-kit cards stacking over the one below."
+      },
+      {
+        "name": "page-lift",
+        "value": "0 30px 60px -20px rgba(0, 0, 0, 0.6)",
+        "purpose": "The page lifting off the footer."
+      },
+      {
+        "name": "physical-device",
+        "value": "0 0 0 1px rgba(245, 251, 247, 0.14), 0 40px 90px -30px rgba(0, 0, 0, 0.85)",
+        "purpose": "The real iPhone capture."
+      }
     ],
     "motion": [
-      { "name": "ease-out", "value": "cubic-bezier(0.22, 1, 0.36, 1)", "purpose": "Primary easing for reveals, depth, and directional movement." },
-      { "name": "interaction", "value": "180ms–220ms", "purpose": "Fast link, button, disclosure, and list feedback." },
-      { "name": "reveal", "value": "700ms", "purpose": "One-time opacity, rise, and blur resolution after capability checks." },
-      { "name": "aurora-drift", "value": "18s–24s", "purpose": "Slow atmospheric light movement on the hero." },
-      { "name": "scan-pass", "value": "7.5s", "purpose": "Measured sweep across the species proof field." },
-      { "name": "pointer-field", "value": "12% eased tracking", "purpose": "Fine-pointer-only hero light that follows movement without replacing the cursor." }
+      {
+        "name": "ease",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Primary easing for state, reveal, and depth."
+      },
+      {
+        "name": "interaction",
+        "value": "150ms-250ms",
+        "purpose": "Button, link, tile, and disclosure feedback."
+      },
+      {
+        "name": "answer-stagger",
+        "value": "520ms rise, 60-360ms delays",
+        "purpose": "Replay of the chosen Ask answer."
+      },
+      {
+        "name": "hero-fade",
+        "value": "1.4s",
+        "purpose": "Hero canvas fade-in."
+      },
+      {
+        "name": "hero-frame",
+        "value": "66ms minimum",
+        "purpose": "Sky, star and lake redraw cadence (15 fps) while the hero is visible."
+      }
     ],
     "breakpoints": [
-      { "name": "stack", "value": "800px" },
-      { "name": "compact", "value": "520px" }
+      {
+        "name": "stack",
+        "value": "1100px"
+      },
+      {
+        "name": "lamp-4px",
+        "value": "hero width below 1000px"
+      },
+      {
+        "name": "menu",
+        "value": "800px"
+      },
+      {
+        "name": "list",
+        "value": "760px"
+      },
+      {
+        "name": "compact",
+        "value": "520px"
+      }
     ]
   },
   "components": [
@@ -43,57 +372,111 @@
       "name": "Primary Button",
       "kind": "button",
       "refersTo": "button-primary",
-      "description": "The decisive contact action on reading surfaces.",
-      "html": "<a class=\"ds-button-primary\" href=\"#\">Contact Aurora</a>",
-      "css": ".ds-button-primary { display: inline-flex; min-height: 48px; align-items: center; justify-content: center; padding: 13px 19px; border: 1px solid var(--ink, #10201a); border-radius: 0; color: var(--white, #f5fbf7); background: var(--ink, #10201a); font: 740 .78rem/1.1 -apple-system, BlinkMacSystemFont, sans-serif; text-decoration: none; transition: background-color 180ms ease, transform 180ms cubic-bezier(.22,1,.36,1), box-shadow 180ms ease; } .ds-button-primary:hover { background: var(--spruce, #143f35); transform: translateY(-2px); box-shadow: 0 10px 24px rgba(16,32,26,.18); } .ds-button-primary:active { transform: translateY(0); } .ds-button-primary:focus-visible { outline: 3px solid var(--signal, #a6300f); outline-offset: 4px; }"
-    },
-    {
-      "name": "Hero Button",
-      "kind": "button",
-      "refersTo": "hero-button",
-      "description": "The luminous contact action reserved for dark atmospheric surfaces.",
-      "html": "<a class=\"ds-hero-button\" href=\"#\">Contact Aurora</a>",
-      "css": ".ds-hero-button { display: inline-flex; min-height: 48px; align-items: center; justify-content: center; padding: 13px 19px; border: 1px solid var(--aurora-cyan, #15d9c5); border-radius: 0; color: var(--night, #061311); background: var(--aurora-cyan, #15d9c5); font: 740 .78rem/1.1 -apple-system, BlinkMacSystemFont, sans-serif; text-decoration: none; transition: background-color 180ms ease, transform 180ms cubic-bezier(.22,1,.36,1), box-shadow 180ms ease; } .ds-hero-button:hover { background: #6ef3e2; transform: translateY(-2px); box-shadow: 0 16px 26px rgba(0,0,0,.3); } .ds-hero-button:active { transform: translateY(0); } .ds-hero-button:focus-visible { outline: 3px solid var(--signal, #a6300f); outline-offset: 4px; }"
+      "description": "Square cyan action, used for Contact Aurora.",
+      "html": "<a class=\"ds-button\" href=\"#\">Contact Aurora</a>",
+      "css": ".ds-button { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 13px 20px; border: 0; border-radius: 0; color: #061311; background: #15d9c5; font: 650 0.95rem/1 -apple-system, BlinkMacSystemFont, sans-serif; text-decoration: none; transition: background-color 200ms, transform 150ms cubic-bezier(0.16, 1, 0.3, 1); } .ds-button:hover { background: #7ff0e2; } .ds-button:active { transform: translateY(1px) scale(0.99); } .ds-button:focus-visible { outline: 3px solid #ff7a4d; outline-offset: 4px; }"
     },
     {
       "name": "Navigation",
       "kind": "nav",
-      "description": "Compact section navigation with a quiet Aurora family label and descriptive GitHub exit.",
-      "html": "<nav class=\"ds-nav\"><span>Aurora Survival <small>An Aurora product</small></span><a href=\"#\">Open Source</a><a href=\"#\">Founder</a><a href=\"#\">GitHub ↗</a></nav>",
-      "css": ".ds-nav { display: flex; align-items: center; gap: 24px; color: var(--ink, #10201a); background: var(--paper, #f7f9f5); font: 660 .76rem/1 -apple-system, BlinkMacSystemFont, sans-serif; } .ds-nav a { min-height: 44px; display: inline-flex; align-items: center; padding: 12px 0; color: inherit; text-decoration: none; border-bottom: 1px solid transparent; transition: color 180ms ease, border-color 180ms ease; } .ds-nav a:hover { color: var(--teal, #087b76); border-color: currentColor; } .ds-nav a:focus-visible { outline: 3px solid var(--signal, #a6300f); outline-offset: 4px; }"
+      "refersTo": "nav",
+      "description": "Header links with cyan mono indices and an inset-framed GitHub link.",
+      "html": "<nav class=\"ds-nav\"><a href=\"#\"><span class=\"ds-nav-i\">01</span>Ask</a><a href=\"#\"><span class=\"ds-nav-i\">02</span>Field kit</a><a class=\"ds-nav-gh\" href=\"#\">GitHub</a></nav>",
+      "css": ".ds-nav { display: flex; align-items: center; gap: 4px; padding: 12px; background: #061311; color: #f5fbf7; } .ds-nav a { display: inline-flex; align-items: center; gap: 8px; padding: 9px 12px; color: inherit; text-decoration: none; font: 550 0.9rem/1.2 -apple-system, BlinkMacSystemFont, sans-serif; transition: background-color 200ms; } .ds-nav a:hover { background: rgba(245, 251, 247, 0.07); } .ds-nav a:focus-visible { outline: 3px solid #ff7a4d; outline-offset: 4px; } .ds-nav-i { color: #15d9c5; font: 600 0.75rem/1 ui-monospace, Menlo, monospace; } .ds-nav-gh { margin-left: 8px; box-shadow: inset 0 0 0 1px rgba(166, 215, 198, 0.3); }"
     },
     {
-      "name": "FAQ Row",
+      "name": "Ask Panel",
       "kind": "custom",
-      "description": "A native, ruled disclosure for practical product details.",
-      "html": "<details class=\"ds-faq\"><summary>Does Aurora work without a connection?</summary><p>Prepared guidance and maps run locally.</p></details>",
-      "css": ".ds-faq { max-width: 620px; color: var(--ink, #10201a); border-top: 1px solid var(--line-strong, #9eaaa1); border-bottom: 1px solid var(--line-strong, #9eaaa1); font-family: -apple-system, BlinkMacSystemFont, sans-serif; } .ds-faq summary { min-height: 44px; padding: 24px 44px 24px 0; cursor: pointer; font-weight: 710; transition: color 180ms ease; } .ds-faq summary:hover { color: var(--teal, #087b76); } .ds-faq summary:focus-visible { outline: 3px solid var(--signal, #a6300f); outline-offset: 4px; } .ds-faq p { color: var(--muted, #5b6962); line-height: 1.6; }"
+      "refersTo": "ask-card",
+      "description": "Solid square panel with cyan corner ticks and a radio grid of manual questions.",
+      "html": "<div class=\"ds-ask\"><p class=\"ds-ask-title\">Ask the field manual</p><div class=\"ds-ask-q\"><label><input type=\"radio\" name=\"q\" checked> Safe water</label><label><input type=\"radio\" name=\"q\"> Shivering</label></div></div>",
+      "css": ".ds-ask { position: relative; max-width: 430px; padding: 18px 20px; color: #f5fbf7; background: rgba(6, 19, 17, 0.88); box-shadow: inset 0 0 0 1px rgba(166, 215, 198, 0.3), 0 24px 60px -24px rgba(3, 10, 9, 0.8); font-family: -apple-system, BlinkMacSystemFont, sans-serif; } .ds-ask::before, .ds-ask::after { content: ''; position: absolute; width: 12px; height: 12px; border: 0 solid #15d9c5; } .ds-ask::before { top: -1px; left: -1px; border-width: 2px 0 0 2px; } .ds-ask::after { right: -1px; bottom: -1px; border-width: 0 2px 2px 0; } .ds-ask-title { margin: 0 0 14px; font: 800 1.35rem/1 Archivo, 'Arial Narrow', sans-serif; font-stretch: 80%; } .ds-ask-q { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; } .ds-ask-q label { display: flex; gap: 10px; min-height: 46px; padding: 8px 11px; color: #c3d4cc; background: rgba(245, 251, 247, 0.04); box-shadow: inset 0 0 0 1px rgba(166, 215, 198, 0.15); font-size: 0.82rem; font-weight: 550; cursor: pointer; transition: color 200ms, background-color 200ms, box-shadow 200ms; } .ds-ask-q label:hover { color: #f5fbf7; box-shadow: inset 0 0 0 1px rgba(166, 215, 198, 0.3); } .ds-ask-q label:has(:checked) { color: #f5fbf7; background: rgba(21, 217, 197, 0.1); box-shadow: inset 0 0 0 1px rgba(21, 217, 197, 0.55); } .ds-ask-q label:has(:focus-visible) { outline: 3px solid #ff7a4d; outline-offset: 2px; } .ds-ask-q input { appearance: none; width: 10px; height: 10px; margin: 3px 0 0; border: 1px solid #8aa298; } .ds-ask-q input:checked { border-color: #15d9c5; background: #15d9c5; } "
     },
     {
-      "name": "Contact Disclosure",
-      "kind": "custom",
-      "description": "One native disclosure that reveals Email and GitHub contact choices only when requested.",
-      "html": "<details class=\"ds-contact\"><summary>Contact Aurora <span class=\"ds-contact-toggle\" aria-hidden=\"true\"></span></summary><div><a href=\"#\">Email</a><a href=\"#\">GitHub</a></div></details>",
-      "css": ".ds-contact { max-width: 470px; border-block: 1px solid var(--line-strong, #9eaaa1); } .ds-contact summary { min-height: 52px; display: flex; align-items: center; justify-content: space-between; cursor: pointer; font-weight: 730; } .ds-contact-toggle { width: 14px; height: 14px; color: var(--teal, #087b76); } .ds-contact div { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); border-top: 1px solid var(--line, #c5cec6); } .ds-contact a { min-height: 72px; display: grid; align-content: center; padding: 14px 18px; }"
+      "name": "Fact Chips",
+      "kind": "chip",
+      "refersTo": "chip",
+      "description": "Square mono facts on a tool card.",
+      "html": "<ul class=\"ds-chips\"><li>1,050 passages</li><li>On-device</li></ul>",
+      "css": ".ds-chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 0; padding: 0; list-style: none; } .ds-chips li { padding: 6px 10px; color: #f5fbf7; background: rgba(166, 215, 198, 0.08); font: 550 0.78rem/1.3 ui-monospace, Menlo, monospace; }"
     },
     {
-      "name": "Product Family Footer",
+      "name": "Field Kit Card",
+      "kind": "card",
+      "refersTo": "tool-card",
+      "description": "Flat Night 2 card with a title, paragraph, and a Flare limitation note.",
+      "html": "<article class=\"ds-tool\"><h3>Ask, offline.</h3><p>Answers come from the reviewed manual on the device.</p><p class=\"ds-tool-note\">Educational aid, not emergency care.</p></article>",
+      "css": ".ds-tool { max-width: 520px; padding: clamp(28px, 3.4vw, 48px); color: #f5fbf7; background: #0b1f1b; box-shadow: inset 0 0 0 1px rgba(166, 215, 198, 0.3), 0 -24px 60px -40px rgba(0, 0, 0, 0.8); font-family: -apple-system, BlinkMacSystemFont, sans-serif; } .ds-tool h3 { margin: 0; font: 800 2.4rem/0.93 Archivo, 'Arial Narrow', sans-serif; font-stretch: 78%; letter-spacing: -0.015em; } .ds-tool p { margin: 20px 0 0; color: #c3d4cc; } .ds-tool .ds-tool-note { display: flex; gap: 10px; margin-top: 18px; color: #f5fbf7; font-size: 0.9rem; } .ds-tool-note::before { content: ''; flex: none; width: 8px; height: 8px; margin-top: 7px; background: #ff7a4d; }"
+    },
+    {
+      "name": "Square Lamps",
       "kind": "custom",
-      "description": "A compact, subordinate icon-and-name link to the Aurora Digest repository.",
-      "html": "<a class=\"ds-project\" href=\"#\"><img src=\"digest-icon.svg\" width=\"24\" height=\"24\" alt=\"Aurora Digest icon\"><span>Aurora Digest</span></a>",
-      "css": ".ds-project { min-height: 44px; display: inline-flex; align-items: center; gap: 9px; color: var(--ink, #10201a); font: 700 .72rem/1.4 ui-monospace, monospace; text-decoration: underline; text-underline-offset: 4px; } .ds-project img { width: 24px; height: 24px; }"
+      "refersTo": "headlamp-pixel-field",
+      "description": "Static sample of the lamp grammar: three dithered sizes on Night with a seam.",
+      "html": "<div class=\"ds-lamps\"><i style=\"--s:4px;--c:#fff3dc\"></i><i style=\"--s:3px;--c:#b6c3e4\"></i><i style=\"--s:2px;--c:#ff9a52\"></i><i style=\"--s:3px;--c:#735358\"></i><i style=\"--s:2px;--c:#16213f\"></i><i style=\"--s:4px;--c:#a8d2d0\"></i></div>",
+      "css": ".ds-lamps { display: inline-grid; grid-template-columns: repeat(6, 5px); padding: 10px; background: #061311; transform: scale(6); transform-origin: 0 0; } .ds-lamps i { display: grid; place-items: center; width: 5px; height: 5px; } .ds-lamps i::before { content: ''; width: var(--s); height: var(--s); background: var(--c); }"
     }
   ],
   "narrative": {
     "northStar": "Kinetic Field Signal",
-    "overview": "Aurora feels like dependable field equipment activated under a moving night sky. The field-manual foundation remains direct, legible, and evidence-led; controlled aurora light supplies motion, depth, and a memorable sense of readiness. Aurora Survival remains the flagship within the Aurora product family, with a quiet family label and compact Aurora Digest footer mention. The system is a mature SaaS presentation grounded in an outdoor product. It uses real product evidence, strong section pacing, and restrained atmospheric effects without generic AI particles, fake dashboards, decorative chat bubbles, or invented claims.",
-    "keyCharacteristics": ["A cinematic full-width first viewport with slow teal, blue, and violet light.", "Full-width chapters with centered content measures and no negative section overlap.", "Physical-device proof as the primary product material.", "A crisp pixel wildlife detection graphic within the species scanner field.", "Warm paper reading sections separated by decisive dark product moments.", "Square controls, thin rules, compact measurement labels, and generous space.", "One coordinated motion language that becomes completely static when requested.", "Quiet product-family labeling that keeps Aurora Survival visually primary."],
-    "rules": [
-      { "name": "The Aurora Field Rule", "body": "Saturated teal, blue, and violet may move across dark atmospheric surfaces. Reading surfaces remain restrained, and saturated color never replaces product evidence.", "section": "colors" },
-      { "name": "The Plain Language Rule", "body": "Let scale and weight supply authority; copy stays concrete and never performs futurism.", "section": "typography" },
-      { "name": "The Physical Evidence Rule", "body": "Depth supports real product evidence; it never turns ordinary content into floating UI chrome.", "section": "elevation" }
+    "overview": "**Creative North Star: \"Kinetic Field Signal\"**\n\nAurora feels like dependable field equipment switched on in the hours after the signal drops. The field-manual foundation stays direct, legible, and evidence-led; square lamps of light supply motion, depth, and a memorable sense of readiness.\n\nThe page proves the product instead of describing it. The hero stands a working sample of the reviewed manual inside a real place where phones fail: a mountain lake under the Milky Way. The stage shows the real iPhone build, and every claim traces to repository evidence. There are no generic AI particles, fake dashboards, decorative chat bubbles, or invented claims.\n\nAurora Survival remains the flagship within the Aurora product family. A quiet header label (\"An Aurora Forge Lab product\") establishes the relationship, and the footer lists the studio's other products and links to Aurora Forge Lab without competing with Survival's primary story. The hero shares Aurora Forge's square-lamp grammar, so the products read as one family.",
+    "keyCharacteristics": [
+      "One signature motif family, the Headlamp Pixel Field, reused at every scale: the Milky Way hero, the card numerals, the Maps topography, and the footer wordmark.",
+      "A live, offline proof of the manual above the fold.",
+      "Huge condensed Archivo display type against calm system body text.",
+      "One continuous night palette from hero to footer.",
+      "Square controls, thin inset rules, viewfinder corner ticks, and generous space.",
+      "Motion that is scrubbed by scroll or answers the pointer, and is fully static on request."
     ],
-    "dos": ["Do use real app captures whenever describing product behavior.", "Do keep claims traceable to product documentation or repository evidence.", "Do use light, motion, spacing, and scale to lead attention.", "Do preserve keyboard focus, mobile readability, no-JavaScript content, and reduced motion.", "Do keep the BioCLIP, founder GitHub, and Aurora Digest repository links descriptive and safe."],
-    "donts": ["Don't add particles, glowing orbs, fake dashboards, testimonials, customer logos, or decorative chat bubbles.", "Don't turn sections into interchangeable rounded cards or oversized pills.", "Don't introduce web fonts, trackers, or third-party runtime assets.", "Don't publish the founder's name in page copy; use contact and profile links.", "Don't imply the App Store release is currently available."]
+    "rules": [
+      {
+        "name": "The Square Lamp Rule",
+        "body": "Generated light is square lamps on Night with a visible seam. No soft particles, blurred blobs, or smooth gradients stand in for it.",
+        "section": "motif"
+      },
+      {
+        "name": "The Aurora Field Rule",
+        "body": "Saturated teal, blue, and violet move only inside generated light on dark surfaces and in actions. Reading surfaces remain restrained, and saturated color never replaces product evidence.",
+        "section": "colors"
+      },
+      {
+        "name": "The Cyan Action Rule",
+        "body": "In the hero, the photograph supplies starlight, the horizon's glow and village light, and Aurora Cyan stays the one action colour.",
+        "section": "colors"
+      },
+      {
+        "name": "The Plain Language Rule",
+        "body": "Let scale and weight supply authority; copy stays concrete and never performs futurism.",
+        "section": "typography"
+      },
+      {
+        "name": "The Physical Evidence Rule",
+        "body": "Depth supports real product evidence; it never turns ordinary content into floating UI chrome.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Solid Over Motion Rule",
+        "body": "A surface over moving light is solid (88% Night) with a soft shadow, never frosted glass. Only the header, over static content after the first scroll, uses blur.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do use real app captures and real manual passages whenever describing product behavior.",
+      "Do keep claims traceable to product documentation or repository evidence.",
+      "Do render generated light as square lamps on Night, reusing the Headlamp Pixel Field rather than adding new decorative motifs.",
+      "Do thin the lamps behind any text that sits over a field.",
+      "Do credit adapted third-party scenes in `Website/third-party-notices.txt`.",
+      "Do preserve keyboard focus, mobile readability, no-JavaScript content, and reduced motion."
+    ],
+    "donts": [
+      "Don't add particles, glowing orbs, fake dashboards, testimonials, customer logos, metrics strips, or decorative chat bubbles.",
+      "Don't turn sections into interchangeable rounded cards or oversized pills.",
+      "Don't put frosted glass over moving light.",
+      "Don't mark callouts with a coloured side stripe.",
+      "Don't load fonts, scripts, trackers, or any other asset from a third party at runtime.",
+      "Don't add fade-in-on-scroll to every block, or idle looping animation outside the hero fog.",
+      "Don't publish the founder's name in page copy; use contact and profile links.",
+      "Don't imply the App Store release is currently available."
+    ]
   }
 }
