@@ -180,7 +180,9 @@ class PixelField {
    the lake drops a stone in it, as on Aurora Forge's bay. */
 function photoScene(hero) {
   const canvas = hero.querySelector(".hero-field");
-  const ctx = canvas && canvas.getContext("2d");
+  // (a software canvas: the scene is rewritten from memory every frame, and a GPU canvas fed that
+  // way flashed blank while the page scrolled)
+  const ctx = canvas && canvas.getContext("2d", { willReadFrequently: true });
   if (!ctx) return null;
 
   const hex = (s) => [1, 3, 5].map((i) => parseInt(s.slice(i, i + 2), 16));
