@@ -97,10 +97,9 @@ section[id] { scroll-margin-top: 76px; }
   transition: background-color 400ms var(--ease), border-color 400ms var(--ease), color 400ms var(--ease);
 }
 .site-header.is-solid {
-  background: rgba(6, 19, 17, 0.8);
+  /* (no backdrop blur: re-blurring the animated hero under it every frame made the page flicker) */
+  background: rgba(6, 19, 17, 0.92);
   border-color: var(--line-d);
-  -webkit-backdrop-filter: blur(14px) saturate(1.2);
-  backdrop-filter: blur(14px) saturate(1.2);
 }
 html:not(.js) .site-header { background: rgba(6, 19, 17, 0.92); border-color: var(--line-d); }
 .nav-shell {

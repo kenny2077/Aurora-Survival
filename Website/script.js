@@ -433,7 +433,9 @@ function photoScene(hero) {
   function resize() {
     const w = hero.clientWidth, h = hero.clientHeight;
     if (!w || !h || !sr) return;
-    const vh = Math.min(h, window.innerHeight);
+    // the first screen, from the hero's own 100svh floor: stable while a phone's toolbar slides in
+    // and out, so scrolling never rebuilds (and blanks) the canvas
+    const vh = Math.min(h, parseFloat(getComputedStyle(hero).minHeight) || window.innerHeight);
     lamp = Math.max(3, Math.round(w / 480));
     const nextP = Math.round(lamp * Math.min(2, window.devicePixelRatio || 1));
     const cols = Math.ceil(w / lamp), rows = Math.ceil(h / lamp), vrows = vh / lamp;
@@ -461,7 +463,8 @@ function photoScene(hero) {
     const moving = [];
     for (let k = 0; k < N; k++) { lampAt(k, 0); if (cW[k] || cTw[k]) moving.push(k); }
     dyn = Uint32Array.from(moving); lit = new Set();
-    dirty = true;
+    ctx.putImageData(img, 0, 0); // paint now: resizing the canvas has just cleared it
+    dirty = false;
     requestAnimationFrame(() => canvas.classList.add("is-ready"));
   }
 
@@ -718,14 +721,18 @@ function onScroll() {
 
 let lastY = -1;
 let lastW = -1;
+let scrolledAt = 0;
 function loop() {
   lenis?.raf(performance.now());
   if (window.scrollY !== lastY || window.innerWidth !== lastW) {
     lastY = window.scrollY;
     lastW = window.innerWidth;
+    scrolledAt = performance.now();
     onScroll();
   }
-  scene?.frame(performance.now());
+  // (the hero holds still while the page scrolls: redrawing its large canvas mid-scroll made it
+  // flash; it picks up again a moment after scrolling stops)
+  if (performance.now() - scrolledAt > 160) scene?.frame(performance.now());
   for (const f of fields) f.frame();
   requestAnimationFrame(loop);
 }

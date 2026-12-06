@@ -148,7 +148,7 @@ The hero is the photograph behind the approved trendradar-daily Milky Way animat
 - **A lively sky:** stars twinkle hard, each at its own pace, and one in twelve cells of open sky scintillates softly, livelier in the Milky Way's bright dust, so the whole sky shimmers as the GIF's does.
 - **Legibility:** no lamps step back behind the copy or the panel (a darker box there reads as a shadow); the headline, the white lede, the availability label and the panel carry layered dark text shadows over the scene.
 - **Load moment:** the canvas fades in over 1.4s once the photograph has decoded; once drawn, the hero beneath it is Night.
-- **Ambient motion:** stars twinkle and the dust scintillates; the lake flows and its reflections glint continuously; a star falls now and then; at 15 fps, only while the hero is on screen. Each frame repaints only the cells that move (the lake, the twinkling cells and any shooting star); everything else is painted once per size.
+- **Ambient motion:** stars twinkle and the dust scintillates; the lake flows and its reflections glint continuously; a star falls now and then; at 15 fps, only while the hero is on screen and the page is not scrolling (redrawing the large canvas mid-scroll made it flash; it resumes 160ms after scrolling stops). The first screen is measured from the hero's 100svh floor, so a phone's sliding toolbar never rebuilds the canvas, and a rebuild paints at once. Each frame repaints only the cells that move (the lake, the twinkling cells and any shooting star); everything else is painted once per size.
 - **Fallbacks:** reduced motion renders one still frame. Without JavaScript, the photograph itself, dimmed, fills the hero.
 
 ### The pixel field family below the hero
@@ -249,7 +249,7 @@ Content frames and controls remain square. Thin rules and inset 1px frames estab
 
 ### Navigation
 
-The fixed header is a three-column grid, as on Aurora Forge: the production icon and Archivo name on the left (the "An Aurora Forge Lab product" label lives in the footer), and the numbered anchors with cyan mono indices centered. The right column stays empty; GitHub is the hero's primary action. It is transparent over the hero and turns to blurred night after the first scroll. On narrow screens a labelled Menu toggle opens full-width ruled rows and closes with Escape.
+The fixed header is a three-column grid, as on Aurora Forge: the production icon and Archivo name on the left (the "An Aurora Forge Lab product" label lives in the footer), and the numbered anchors with cyan mono indices centered. The right column stays empty; GitHub is the hero's primary action. It is transparent over the hero and turns to near-opaque night (92%) after the first scroll, with no backdrop blur, which flickered over the animated hero. On narrow screens a labelled Menu toggle opens full-width ruled rows and closes with Escape.
 
 ### Ask the field manual
 
