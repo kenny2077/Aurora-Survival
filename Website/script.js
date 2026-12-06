@@ -721,18 +721,14 @@ function onScroll() {
 
 let lastY = -1;
 let lastW = -1;
-let scrolledAt = 0;
 function loop() {
   lenis?.raf(performance.now());
   if (window.scrollY !== lastY || window.innerWidth !== lastW) {
     lastY = window.scrollY;
     lastW = window.innerWidth;
-    scrolledAt = performance.now();
     onScroll();
   }
-  // (the hero holds still while the page scrolls: redrawing its large canvas mid-scroll made it
-  // flash; it picks up again a moment after scrolling stops)
-  if (performance.now() - scrolledAt > 160) scene?.frame(performance.now());
+  scene?.frame(performance.now());
   for (const f of fields) f.frame();
   requestAnimationFrame(loop);
 }
